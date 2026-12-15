@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloth Dolls Course — Learn from scratch</title>
+<meta name="description" content="Learn to make beautiful cloth dolls from scratch, even if you've never sewn before. 40+ video lessons, patterns, lifetime access and a certificate.">
+<meta property="og:title" content="Mariana's Cloth Doll Course">
+<meta property="og:description" content="40+ step-by-step video lessons, patterns and lifetime access. Perfect for beginners.">
+<meta property="og:image" content="https://www.clothdollcourse.online/images/hero-en.webp">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.clothdollcourse.online/v2/">
+<meta name="theme-color" content="#FDFBF8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧵</text></svg>">
+<link rel="preload" href="../fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../images/hero-en-1024.webp" as="image" type="image/webp" imagesrcset="../images/hero-en-1024.webp 1024w, ../images/hero-en.webp 1396w" imagesizes="(min-width:860px) 500px, calc(100vw - 40px)">
+<style>
+  @font-face{font-family:"DM Sans";src:url(../fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-style:normal;font-display:swap;
+    unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Fraunces;src:url(../fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap;
+    unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  /* fuentes de respaldo con medidas parecidas: evitan que el texto "salte" al cargar */
+  @font-face{font-family:"Fraunces Fallback";src:local("Georgia");size-adjust:94%}
+  @font-face{font-family:"DM Sans Fallback";src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica");size-adjust:103%}
+  :root{
+    --cream:#FDFBF8; --paper:#F6EFE6; --ink:#172B2D; --muted:#55615F;
+    --green:#3F8A58; --green-d:#2F6E45; --gold:#C58A16; --rose:#E9C9C1; --line:#E7DED2;
+    --radius:18px; --shadow:0 10px 30px rgba(23,43,45,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font:17px/1.6 "DM Sans","DM Sans Fallback",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;height:auto;display:block}
+  h1,h2,h3{font-family:Fraunces,"Fraunces Fallback",Georgia,serif;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+  h1{font-size:clamp(2rem,5.5vw,3.4rem)}
+  h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:.6em}
+  h3{font-size:1.2rem}
+  em.hl{font-style:normal;color:var(--gold)}
+  h1{text-wrap:balance}
+  h1 .nw{white-space:nowrap}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .narrow{max-width:720px}
+  section{padding:72px 0}
+  .center{text-align:center}
+  .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+  .lead{font-size:1.15rem;color:var(--muted)}
+  .alt{background:var(--paper)}
+
+  /* Botón */
+  .btn{display:inline-flex;flex-direction:column;align-items:center;gap:2px;background:var(--green);color:#fff;text-decoration:none;
+    font-weight:700;font-size:1.1rem;letter-spacing:.02em;padding:18px 34px;border-radius:999px;box-shadow:0 8px 22px rgba(63,138,88,.35);
+    transition:transform .15s,background .15s}
+  .btn small{font-weight:500;font-size:.8rem;opacity:.9;letter-spacing:0}
+  .btn:hover{background:var(--green-d);transform:translateY(-2px)}
+  @media(max-width:600px){.btn{font-size:.95rem;letter-spacing:0;padding:20px 26px;white-space:nowrap;max-width:100%}.btn small{font-size:.8rem}}
+  @media(max-width:380px){.btn{font-size:.86rem;padding:19px 18px}}
+  .trust{margin-top:12px;font-size:.88rem;color:var(--muted)}
+
+  /* Hero */
+  .hero{padding:48px 0 64px}
+  .hero-grid{display:grid;gap:36px;align-items:center}
+  .hero p.lead{margin:18px 0 28px}
+  .hero-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem}
+  @media(min-width:860px){.hero-grid{grid-template-columns:1.05fr 1fr}.hero{padding:72px 0 88px}}
+
+  /* Dolores */
+  .pains{display:grid;gap:18px;margin-top:36px}
+  .pain{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:grid;gap:16px;align-items:center}
+  .pain img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+  .pain p{color:var(--muted);margin-top:6px}
+  .pain .illus{border-radius:12px;width:100%;aspect-ratio:4/3;display:block}
+  @media(min-width:760px){.pains{grid-template-columns:1fr 1fr}}
+
+  /* Galerías */
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
+  .gallery img{border-radius:14px;aspect-ratio:1/1;object-fit:cover;width:100%;background:#eee}
+  .gallery.tall img{aspect-ratio:4/5}
+  .gallery.solo{grid-template-columns:1fr}
+  @media(min-width:760px){.gallery,.gallery.solo{grid-template-columns:repeat(4,1fr)}}
+
+  @media(max-width:759px){.desk-only{display:none!important}}
+  .stat{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:28px}
+  .stat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 22px;min-width:150px}
+  .stat b{display:block;font-family:Fraunces,"Fraunces Fallback",Georgia,serif;font-size:1.9rem;color:var(--green)}
+  .stat span{font-size:.9rem;color:var(--muted)}
+
+  /* Bonos */
+  .bonus-list{display:grid;gap:22px;margin-top:32px;text-align:left}
+  .bonus{display:grid;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .bonus .media{background:#EFE3D3;padding:18px;display:flex;align-items:center;justify-content:center}
+  .bonus .media img{width:100%;max-width:300px;border-radius:14px;box-shadow:0 8px 20px rgba(23,43,45,.15)}
+  .bonus .body{padding:22px 24px 26px;display:flex;flex-direction:column;justify-content:center}
+  .bonus .meta{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .bonus .num{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .bonus .pill{font-size:.72rem;font-weight:700;color:var(--green-d);background:#E2F0E6;border-radius:999px;padding:3px 10px}
+  .bonus h3{font-size:1.3rem;margin-bottom:8px}
+  .bonus p{color:var(--muted);font-size:.95rem}
+  .review{margin:0}
+  .bonus .inc{margin-top:14px;font-size:.85rem;font-weight:700;color:#B5553F}
+  @media(min-width:760px){
+    .bonus{grid-template-columns:240px 1fr}
+    .bonus .media img{max-width:200px}
+    .bonus.big{grid-template-columns:1fr 1.5fr}
+    .bonus.big .media{order:2;padding:26px}
+    .bonus.big .media img{max-width:440px}
+    .bonus.big h3{font-size:1.6rem}
+  }
+
+  /* Testimonios */
+  .reviews{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 20px;margin-top:24px;scrollbar-width:none}
+  .reviews::-webkit-scrollbar{display:none}
+  .review{flex:0 0 auto;width:min(230px,62vw);aspect-ratio:195/350;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:0 6px 18px rgba(23,43,45,.07);scroll-snap-align:center}
+  .review img{width:100%;height:100%;object-fit:cover;object-position:top center}
+  .hint{font-size:.85rem;color:var(--muted)}
+  @media(min-width:760px){
+    .reviews{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;overflow:visible;padding:8px 0 0;margin-top:32px}
+    .review{width:auto}
+    .hint{display:none}
+  }
+
+  /* Stack de valor */
+  .stack{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:10px 24px;margin-top:28px;box-shadow:var(--shadow)}
+  .stack li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+  .stack li:last-child{border:0;font-weight:700}
+  .stack li span:first-child::before{content:"✓ ";color:var(--green);font-weight:700}
+  .stack li:last-child span:first-child::before{content:""}
+  .stack s{color:var(--muted)}
+
+  /* Certificado */
+  .cert-title{text-align:center;font-family:"DM Sans","DM Sans Fallback",Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;color:var(--gold);font-size:clamp(1.5rem,3.6vw,2.1rem);margin-bottom:36px}
+  .cert-grid{display:grid;gap:32px;align-items:center}
+  .cert-text p{color:var(--muted);font-weight:500;font-size:1.05rem;margin-bottom:16px}
+  .cert-text p:last-child{margin-bottom:0}
+  .cert-img{width:92%;margin:12px auto;border-radius:14px;transform:rotate(-3deg);
+    box-shadow:0 2px 4px rgba(23,43,45,.06),0 18px 40px rgba(23,43,45,.16);transition:transform .3s}
+  .cert-img:hover{transform:rotate(-1deg) scale(1.01)}
+  @media(min-width:860px){.cert-grid{grid-template-columns:1fr 1fr;gap:48px}}
+
+  /* Oferta */
+  .offer{background:var(--ink);color:#fff}
+  .offer h2{color:#fff}
+  .price-card{background:#fff;color:var(--ink);border-radius:26px;max-width:460px;margin:30px auto 0;padding:34px 26px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+  .price-card .from{color:var(--muted)}
+  .price-card .from s{color:#C0392B}
+  .price-card .badge{display:inline-block;background:#FFF3D6;color:#8A5C00;font-weight:700;font-size:.8rem;letter-spacing:.08em;padding:6px 12px;border-radius:999px;margin:10px 0}
+  .price{font-family:Fraunces,"Fraunces Fallback",Georgia,serif;font-weight:700;line-height:1;margin:8px 0 6px;color:var(--green)}
+  .price sup{font-size:1.3rem;vertical-align:top;position:relative;top:14px}
+  .price .big{font-size:5rem}
+  .price .cents{font-size:2rem}
+  .price-card .once{color:var(--muted);margin-bottom:22px}
+  .price-card .pay{margin:22px auto 0;max-width:320px;opacity:.9}
+
+  /* Garantía */
+  .guarantee{display:grid;gap:24px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:24px;padding:30px}
+  .seal{width:120px;height:120px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;text-align:center;
+    font-family:Fraunces,"Fraunces Fallback",Georgia,serif;font-weight:700;line-height:1.05;margin:0 auto;box-shadow:0 0 0 6px #fff,0 0 0 8px var(--gold)}
+  .seal b{font-size:2.4rem;display:block}
+  @media(min-width:700px){.guarantee{grid-template-columns:150px 1fr}}
+
+  /* FAQ */
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;padding:0 20px}
+  summary{cursor:pointer;font-weight:700;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--green)}
+  details[open] summary::after{content:"–"}
+  details p{padding-bottom:18px;color:var(--muted)}
+
+  footer{padding:36px 0;text-align:center;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+
+</style>
+<script>
+(function(s,e,n,t,i){s[n]=s[n]||function(){(s[n].q=s[n].q||[]).push(arguments)};
+var js=e.createElement('script');js.async=1;js.src=t+'?tid='+i;
+e.head.appendChild(js)})(window,document,'sentinel','https://trackk.clothdollcourse.online/api/t/tracker.js','c1320169-2894-4bc1-994e-c9b70944e89c');
+</script>
+</head>
+<body>
+
+<!-- ======================================================
+     CHECKOUT LINK (Hotmart): change it only here
+     ====================================================== -->
+<script>
+  const CHECKOUT = "https://pay.hotmart.com/K103319903Q?off=62vb0gt3&checkoutMode=10";
+</script>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Learn to make beautiful cloth dolls from scratch, <em class="hl">even if you've never <span class="nw">sewn before.</span></em></h1>
+      <p class="lead">Ready-made patterns and step-by-step lessons, so you finish your first doll with confidence — and a result you'll fall in love with.</p>
+      <div class="chips">
+        <span class="chip">🎥 40+ video lessons</span>
+        <span class="chip">♾️ Lifetime access</span>
+        <span class="chip">📜 Certificate</span>
+        <span class="chip">💬 WhatsApp support</span>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img srcset="../images/hero-en-1024.webp 1024w, ../images/hero-en.webp 1396w" sizes="(min-width:860px) 500px, calc(100vw - 40px)" src="../images/hero-en-1024.webp"
+           alt="Mariana with the cloth dolls she teaches you to make" width="1024" height="827" fetchpriority="high">
+    </div>
+  </div>
+</header>
+
+<!-- DOLORES -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center narrow wrap">
+      <span class="eyebrow">Made for those who love to create</span>
+      <h2>Does this sound familiar?</h2>
+    </div>
+    <div class="pains">
+      <div class="pain">
+        <img width="1200" height="800" loading="lazy" src="../images/pain-materials.webp" alt="Materials for making cloth dolls">
+        <div><h3>You want to start, but don't know which materials to choose.</h3>
+        <p>Fabrics, stuffing, threads, patterns… the first step seems much more complicated than it should be.</p></div>
+      </div>
+      <div class="pain">
+        <img width="1200" height="800" loading="lazy" src="../images/pain-hobby.webp" alt="Sewing a cloth doll">
+        <div><h3>You're looking for a creative activity that brings you peace.</h3>
+        <p>A moment to slow down, work with your hands and watch an idea take shape in front of you.</p></div>
+      </div>
+      <div class="pain">
+        <img width="1200" height="800" loading="lazy" src="../images/pain-income.webp" alt="Cloth doll with coins and a price tag">
+        <div><h3>You want to turn a hobby into income.</h3>
+        <p>Create from home, gain independence and sell dolls with their own personality.</p></div>
+      </div>
+      <div class="pain">
+        <svg class="illus" viewBox="0 0 400 300" role="img" aria-label="From pattern to doll: a clear step-by-step path">
+          <defs>
+            <linearGradient id="bgc" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#F8E6DC"/><stop offset="1" stop-color="#E6EFE3"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="398" height="298" rx="22" fill="url(#bgc)" stroke="#E3D9CC" stroke-width="2"/>
+          <!-- destello superior -->
+          <path d="M200 52 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#D9A21B"/>
+          <!-- 1: molde -->
+          <rect x="34" y="102" width="86" height="86" rx="14" fill="#E3EEDC" stroke="#A9C49F" stroke-width="2.5"/>
+          <rect x="58" y="114" width="38" height="62" rx="3" fill="#FFFBF4" stroke="#C9BFAE" stroke-width="1.5"/>
+          <path d="M77 124 a6 6 0 1 1 0.1 0 M77 136 c-8 2 -10 12 -11 30 h22 c-1 -18 -3 -28 -11 -30" fill="none" stroke="#C2554A" stroke-width="2" stroke-dasharray="3 3"/>
+          <!-- flecha 1 -->
+          <path d="M126 145 h28" stroke="#3E6B4C" stroke-width="3" stroke-linecap="round"/>
+          <path d="M150 138 l9 7 -9 7" fill="none" stroke="#3E6B4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- 2: costura -->
+          <rect x="164" y="102" width="86" height="86" rx="14" fill="#EFA990" stroke="#C9614B" stroke-width="2.5"/>
+          <rect x="190" y="116" width="34" height="58" rx="3" fill="#F6E5C4" stroke="#C9A974" stroke-width="1.5"/>
+          <path d="M196 130 h22 M196 140 h22 M196 150 h22 M196 160 h22" stroke="#B88A55" stroke-width="1.5"/>
+          <path d="M232 112 L214 172" stroke="#5B6F78" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M231 115 c6 12 4 30 -6 46" fill="none" stroke="#C2554A" stroke-width="1.5"/>
+          <!-- flecha 2 -->
+          <path d="M256 145 h28" stroke="#3E6B4C" stroke-width="3" stroke-linecap="round"/>
+          <path d="M280 138 l9 7 -9 7" fill="none" stroke="#3E6B4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- 3: muñeca -->
+          <rect x="294" y="102" width="86" height="86" rx="14" fill="#FBF0CF" stroke="#E2BE5E" stroke-width="2.5"/>
+          <circle cx="324" cy="130" r="8" fill="#8A4B2A"/><circle cx="350" cy="130" r="8" fill="#8A4B2A"/>
+          <circle cx="337" cy="132" r="14" fill="#8A4B2A"/>
+          <circle cx="337" cy="136" r="11" fill="#F6D7BF"/>
+          <path d="M327 128 q10 -8 20 0" fill="#8A4B2A"/>
+          <circle cx="333" cy="137" r="1.6" fill="#3A2A20"/><circle cx="341" cy="137" r="1.6" fill="#3A2A20"/>
+          <circle cx="330" cy="141" r="2" fill="#F2A7A0"/><circle cx="344" cy="141" r="2" fill="#F2A7A0"/>
+          <path d="M327 150 h20 l6 22 h-32z" fill="#E07A6B"/>
+          <path d="M331 172 v8 M343 172 v8" stroke="#F6D7BF" stroke-width="3" stroke-linecap="round"/>
+          <path d="M322 154 l-5 10 M352 154 l5 10" stroke="#F6D7BF" stroke-width="3" stroke-linecap="round"/>
+          <path d="M366 112 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill="#D9A21B"/>
+          <path d="M306 168 l1.8 4 4 1.8 -4 1.8 -1.8 4 -1.8 -4 -4 -1.8 4 -1.8z" fill="#D9A21B"/>
+          <!-- camino -->
+          <path d="M60 222 Q200 268 340 222" fill="none" stroke="#B9473B" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+        </svg>
+        <div><h3>You've tried to learn before, but lacked a clear path.</h3>
+        <p>You need practical, easy-to-follow explanations to move forward with confidence.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUCIÓN + MUÑECAS -->
+<section>
+  <div class="wrap center">
+    <span class="eyebrow">The solution</span>
+    <h2>There's a simpler way to make your dolls</h2>
+    <p class="lead narrow desk-only" style="margin:0 auto">A step-by-step method, from pattern to the last detail, designed for complete beginners.</p>
+    <div class="stat desk-only">
+      <div><b>∞</b><span>lifetime access</span></div>
+      <div><b>100%</b><span>online, at your own pace</span></div>
+    </div>
+    <div class="gallery tall solo">
+      <img width="1024" height="1024" loading="lazy" src="../images/course-1.webp" alt="Cloth doll made in the course">
+      <img width="975" height="1024" loading="lazy" src="../images/course-2.webp" alt="Cloth doll made in the course">
+      <img width="768" height="807" loading="lazy" src="../images/course-3.webp" alt="Cloth doll made in the course">
+      <img width="768" height="807" loading="lazy" src="../images/course-4.webp" alt="Cloth doll made in the course">
+    </div>
+  </div>
+</section>
+
+<!-- ROPITA -->
+<section class="alt">
+  <div class="wrap center">
+    <span class="eyebrow">You'll also learn</span>
+    <h2>Doll clothes and little shoes</h2>
+    <p class="lead narrow" style="margin:0 auto">Give every doll her own style: outfits, hats and little shoes that make all the difference.</p>
+    <div class="gallery solo">
+      <img width="768" height="768" loading="lazy" src="../images/clothes-garden.webp" alt="Mariana's Garden Set – doll outfit">
+      <img width="768" height="768" loading="lazy" src="../images/clothes-gentleman.webp" alt="Little Gentleman Set – doll outfit">
+      <img width="768" height="768" loading="lazy" src="../images/clothes-winter.webp" alt="Charlotte's Winter Set – doll outfit">
+      <img width="768" height="768" loading="lazy" src="../images/clothes-sunshine.webp" alt="Eva's Sunshine Set – doll outfit">
+    </div>
+  </div>
+</section>
+
+<!-- AMIGURUMI -->
+<section>
+  <div class="wrap center">
+    <span class="eyebrow">Exclusive gift</span>
+    <h2>Get a <em class="hl">FREE</em> Amigurumi mini course</h2>
+    <p class="lead narrow" style="margin:0 auto">When you join the Cloth Dolls Course, you also get this mini course to explore a new technique.</p>
+    <div class="gallery tall">
+      <img width="819" height="1024" loading="lazy" src="../images/amigurumi-1.webp" alt="Amigurumi from the mini course">
+      <img width="819" height="1024" loading="lazy" src="../images/amigurumi-2.webp" alt="Amigurumi from the mini course">
+      <img width="819" height="1024" loading="lazy" src="../images/amigurumi-3.webp" alt="Amigurumi from the mini course">
+      <img width="819" height="1024" loading="lazy" src="../images/amigurumi-4.webp" alt="Amigurumi from the mini course">
+    </div>
+  </div>
+</section>
+
+<!-- LO QUE RECIBES -->
+<section class="alt">
+  <div class="wrap narrow">
+    <div class="center"><span class="eyebrow">Everything included</span><h2>Here's what you'll get</h2></div>
+    <ul class="stack">
+      <li><span>Cloth Dolls Course</span><s>US$ 26</s></li>
+      <li><span>Lifetime access</span><s>US$ 5</s></li>
+      <li><span>VIP WhatsApp support</span><s>US$ 5</s></li>
+      <li><span>Extra lessons and new updates</span><s>US$ 10</s></li>
+      <li><span>Amigurumi mini course</span><s>US$ 5</s></li>
+      <li><span>Total value</span><s>US$ 51</s></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CERTIFICADO -->
+<section class="cert">
+  <div class="wrap">
+    <h2 class="cert-title">Certificate of completion</h2>
+    <div class="cert-grid">
+      <div class="cert-text">
+        <p>Every lesson was carefully created so you learn step by step and can become a specialist in making cloth dolls, even if you're starting from scratch.</p>
+        <p>A course created especially for you, who wants to learn to make cloth dolls and turn this beautiful craft into a new opportunity.</p>
+        <p>Besides learning new techniques, you'll develop a skill that can open new opportunities for you. When you finish the lessons, you can download your certificate directly from the platform.</p>
+      </div>
+      <img class="cert-img" loading="lazy" src="../images/certificate-en.webp" width="1492" height="1054" alt="Certificate of completion for the Cloth Dolls Course">
+    </div>
+  </div>
+</section>
+
+<!-- BONOS -->
+<section class="alt">
+  <div class="wrap center">
+    <span class="eyebrow">And there's more</span>
+    <h2>Bonuses included</h2>
+    <div class="bonus-list">
+      <div class="bonus">
+        <div class="media"><img loading="lazy" src="../images/bonus1-en.webp" width="1312" height="1199" alt="Bonus 1: 100 exclusive cloth doll patterns"></div>
+        <div class="body">
+          <div class="meta"><span class="num">Bonus 01</span><span class="pill">Included</span></div>
+          <h3>Bonus 1 - 100 Exclusive Cloth Doll Patterns</h3>
+          <p>Get a collection of 100 patterns to create beautiful cloth dolls!</p>
+          <span class="inc">Included with your purchase</span>
+        </div>
+      </div>
+      <div class="bonus big">
+        <div class="media"><img loading="lazy" src="../images/bonus2-en.webp" width="1312" height="1199" alt="Bonus 2: Complete cloth doll guide"></div>
+        <div class="body">
+          <div class="meta"><span class="num">Bonus 02</span><span class="pill">Included</span></div>
+          <h3>Bonus 2 - Complete Cloth Doll Guide</h3>
+          <p>A practical, easy-to-follow guide to making beautiful cloth dolls, from the very beginning to the finishing touches.</p>
+          <span class="inc">Included with your purchase</span>
+        </div>
+      </div>
+      <div class="bonus">
+        <div class="media"><img loading="lazy" src="../images/bonus3-en.webp" width="1312" height="1199" alt="Bonus 3: Grandpa Gnome lesson and pattern"></div>
+        <div class="body">
+          <div class="meta"><span class="num">Bonus 03</span><span class="pill">Included</span></div>
+          <h3>Bonus 3 - Lesson + Grandpa Gnome Pattern</h3>
+          <p>Learn to make this charming Grandpa Gnome step by step, in a simple and practical way.</p>
+          <span class="inc">Included with your purchase</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section>
+  <div class="wrap center">
+    <span class="eyebrow">Real students</span>
+    <h2>See what students who already started are saying</h2>
+    <p class="hint">Swipe to see more →</p>
+    <div class="reviews">
+      <figure class="review"><img width="579" height="887" loading="lazy" src="../images/testimonial-sara.webp" alt="WhatsApp message from Sara, a student, showing her doll"></figure>
+      <figure class="review"><img width="583" height="887" loading="lazy" src="../images/testimonial-silvania.webp" alt="WhatsApp message from Silvania, a student, showing her doll"></figure>
+      <figure class="review"><img width="583" height="887" loading="lazy" src="../images/testimonial-veridiana.webp" alt="WhatsApp message from Veridiana, a student, showing her doll"></figure>
+      <figure class="review"><img width="1024" height="1536" loading="lazy" src="../images/testimonial-simone.webp" alt="WhatsApp message from Simone, a student, showing her doll"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="offer" id="oferta">
+  <div class="wrap center">
+    <span class="eyebrow" style="color:#9BD3AE">Special offer</span>
+    <h2>Start today for less than the price of one store-bought doll</h2>
+    <div class="price-card">
+      <p class="from">From <s>US$ 51.00</s> for only</p>
+      <span class="badge">SPECIAL LAUNCH PRICE</span>
+      <div class="price"><sup>US$</sup><span class="big">17</span><span class="cents">.00</span></div>
+      <p class="once">One-time payment · Lifetime access</p>
+      <a class="btn js-cta" href="#">I WANT THIS OFFER<small>Instant access to the course</small></a>
+      <p class="trust">🔒 100% secure payment · Instant access</p>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTÍA -->
+<section>
+  <div class="wrap narrow">
+    <div class="guarantee">
+      <div class="seal"><div><b>30</b>DAYS</div></div>
+      <div>
+        <h2 style="font-size:1.6rem">Satisfaction guarantee</h2>
+        <p class="lead" style="font-size:1rem">Log in, watch the lessons and start your first doll. If within the first 30 days you feel the course isn't for you, request a refund directly on Hotmart and get 100% of your money back. No questions asked.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt">
+  <div class="wrap narrow">
+    <div class="center"><span class="eyebrow">Questions</span><h2>Frequently asked questions</h2></div>
+    <details><summary>Do I need to know how to sew?</summary><p>No. The course is designed for complete beginners, with step-by-step explanations and ready-to-use patterns.</p></details>
+    <details><summary>How do I get access?</summary><p>Access is instant: after your purchase you'll receive your login details for the Hotmart platform by email.</p></details>
+    <details><summary>How long will I have access?</summary><p>For life. You pay once and can watch the lessons as many times as you like, at your own pace, including all updates.</p></details>
+    <details><summary>Are there monthly fees?</summary><p>No. It's a one-time payment of US$ 17.00.</p></details>
+    <details><summary>Do I get a certificate?</summary><p>Yes. When you finish the lessons you can download your certificate directly from the platform.</p></details>
+    <details><summary>What if I have questions during the course?</summary><p>You get VIP WhatsApp support to help you at every step.</p></details>
+    <details><summary>What if I don't like it?</summary><p>You have a 30-day guarantee. If you're not satisfied, request a refund on Hotmart and get 100% of your money back.</p></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section>
+  <div class="wrap center narrow">
+    <h2>Your first doll starts with one click</h2>
+    <p class="lead" style="margin-bottom:28px">Lessons, patterns, bonuses and lifetime access for a one-time payment of US$ 17.00.</p>
+    <a class="btn js-cta" href="#">I WANT THIS OFFER<small>Instant access to the course</small></a>
+    <p class="trust">🔒 Secure payment · 30-day guarantee</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="y"></span> Mariana's Cloth Doll Course · All rights reserved</div>
+</footer>
+
+<script>
+  // Todos los botones llevan al checkout (excepto el del hero, que baja a la oferta)
+  document.querySelectorAll('.js-cta').forEach(a => {
+    if (a.getAttribute('href') === '#') { a.href = CHECKOUT; a.rel = 'noopener'; }
+  });
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
